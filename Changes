@@ -1,7 +1,7 @@
 Change history for Perl extension PDF::Table.
 * = work in progress
 
-=== Version 1.008 (2026-08-17) UNRELEASED
+=== Version 1.008 (2026-11-30) UNRELEASED
 
 *   lib/PDF/Table.pm, INFO/Deprecated update, lib/PDF/Table.pod
      All Deprecated items updated to remove old stuff. Give warning message
@@ -16,6 +16,12 @@ Change history for Perl extension PDF::Table.
 
 *   consolidate A/B choice in lib/PDF/Table/ChooseDriver.pm and t/ and
       examples/
+
+    devtools/md_post.pl (new)
+     Add tool for developers, to be run after updating README.md and/or
+      INFO/RoadMap.md. It copies the revised .md file to its place in the
+      proj_docs project (for *.GitHub.io documentation). It is not
+      shipped with the product, so it is not in the MANIFEST.
 
     INFO/RoadMap.md, MANIFEST, util/md2html.pl (new)
      Update for consistent formatting, add to MANIFEST. Add utility for
